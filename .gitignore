@@ -1,0 +1,18 @@
+# Raw/unedited source footage and documents not used by the live site
+/drb2_Trim.mp4
+/dvokrilna-zlozljiva1.mp4
+/dvokrilna-zlozljiva2.mp4
+/MOV_ZLOZLJIVA DRSNA.mp4
+/VID_20200326_102302_Trim.mp4
+/meko_gb_03_20.pdf
+/scheda_cremaliera_2023.pdf
+/Sliding_gate_nylon_rack_diagram_1024x1024.webp
+/Sliding_gate_nylon_rack_diagram_1024x1024 (1).webp
+/vrata-gdsgsd1.jpg
+assets/video/dvokrilna-zlozljiva-1.orig.mp4
+assets/video/dvokrilna-zlozljiva-2.mp4
+
+# Editor / OS / tooling
+.claude/
+.DS_Store
+Thumbs.db
